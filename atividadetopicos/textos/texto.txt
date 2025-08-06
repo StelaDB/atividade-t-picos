@@ -1,0 +1,8 @@
+Olá, este é um texto de exemplo para o Projeto Tópicos Especiais em Desenvolvimento.
+Data de nascimento: 05/04/2002
+Outro formato de data: 2024-01-06
+E-mail: usuario@exemplo.com
+CPF: 123.456.789-09
+Telefone: (87) 98765-4321
+O gato mia bastante.
+Esta linha contém a letra e.
